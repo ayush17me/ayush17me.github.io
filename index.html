@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayush Mishra</title>
+  <meta name="description" content="Ayush Mishra, IT undergrad at IIEST Shibpur working on machine learning, agentic AI and backend systems. 500+ DSA problems solved in C++." />
+  <meta property="og:title" content="Ayush Mishra" />
+  <meta property="og:description" content="IT undergrad at IIEST Shibpur working on machine learning, agentic AI and backend systems." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23fff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,800;1,7..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <img class="portrait" src="portrait.jpg" alt="Ayush Mishra" width="140" height="140" />
+    <h1>Ayush Mishra</h1>
+    <p class="ident">IT undergrad at IIEST Shibpur, working on machine learning, agentic AI and backend systems.</p>
+    <nav class="dir" aria-label="Links">
+      <a href="resume.pdf">Resume</a>
+      <a href="https://github.com/ayush17me">GitHub</a>
+      <a href="https://www.linkedin.com/in/ayushmishra1707">LinkedIn</a>
+      <a href="mailto:ayush771mishra@gmail.com">Email</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="ask" aria-labelledby="ask-h">
+      <h2 id="ask-h">Ask this page</h2>
+      <p class="ask-note">Ask a question and get the matching parts of my resume.</p>
+      <form id="ask-form" role="search">
+        <label for="q" class="visually-hidden">Question</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Ask about a skill" />
+        <button type="submit">Search</button>
+      </form>
+      <p class="tries">Try:
+        <button type="button" class="try">transformers or deep learning</button>
+        <button type="button" class="try">agentic AI</button>
+        <button type="button" class="try">leading people</button>
+        <button type="button" class="try">FastAPI backend</button>
+      </p>
+      <ol id="hits" class="hits" aria-live="polite"></ol>
+    </section>
+
+    <section aria-labelledby="now-h">
+      <h2 id="now-h">At a glance</h2>
+      <dl class="facts">
+        <dt>Now</dt>
+        <dd>Pre-final-year B.Tech in Information Technology, IIEST Shibpur. CGPA <b>8.87</b>/10, graduating May 2028.</dd>
+        <dt>Interests</dt>
+        <dd>Machine learning from classical models to deep learning, agentic AI and backend development.</dd>
+        <dt>Languages</dt>
+        <dd>C++, Python, JavaScript.</dd>
+        <dt>Tools</dt>
+        <dd>PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, FastAPI, React, MySQL, Git.</dd>
+        <dt>Looking for</dt>
+        <dd>Internships in ML engineering or backend development.</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="work-h">
+      <h2 id="work-h">Projects</h2>
+
+      <article class="entry">
+        <h3>Vedic Raga Recommender</h3>
+        <p class="sub">Detects your mood and recommends a raga to match it</p>
+        <ul>
+          <li>NavrasaNet classifies the nine Navarasa emotions at <b>87.32%</b> accuracy, trained on a custom <b>21,752</b>-frame dataset validated by practitioners and grounded in the Natyashastra.</li>
+          <li>A weighted scorer ranks <b>70+</b> ragas by bhava match (70%), season or ritu (20%) and time of day or prahara (10%), using live Open-Meteo weather and GPS, mapped to <b>530+</b> curated YouTube performances.</li>
+          <li>Six listening modes, from therapeutic and study to gym and sleep, each playing its own sequence of ragas. Served by a FastAPI backend with JWT login and SQLite storage.</li>
+        </ul>
+        <p class="stack">PyTorch, FastAPI, JWT, SQLite, Open-Meteo API</p>
+        <p class="see"><a href="https://github.com/ayush17me/Raga_Recommender">Source on GitHub</a></p>
+      </article>
+
+      <article class="entry">
+        <h3>Autojudge</h3>
+        <p class="sub">Predicts how hard a programming problem is from its statement</p>
+        <ul>
+          <li>NLP pipeline trained on <b>4,000+</b> programming problems, using TF-IDF features from titles, descriptions and input/output specs.</li>
+          <li>Random Forest and XGBoost ensemble with SMOTE rebalancing and tuned hyperparameters. Predicts both a difficulty tier and a numeric score.</li>
+          <li>Streamlit app: paste a problem statement and get its tier and score in real time.</li>
+        </ul>
+        <p class="stack">Python, scikit-learn, XGBoost, imbalanced-learn, Streamlit</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <article class="entry">
+        <h3>Core Member, <a href="https://www.edciiests.in/">Entrepreneurship Development Cell, IIEST Shibpur</a></h3>
+        <p class="sub">August 2024 to present</p>
+        <ul>
+          <li>Led coordination for E-Summit ’26: <b>10+</b> keynote sessions and competitions, <b>2,000+</b> attendees.</li>
+          <li>Organized business idea competitions where student founders pitched to seed investors and the campus incubator.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="ach-h">
+      <h2 id="ach-h">Achievements</h2>
+      <ul class="plain">
+        <li><b>500+ DSA problems</b> solved in C++ across LeetCode and Codeforces.</li>
+        <li><b>DeepLearning.AI:</b> Machine Learning Specialization, Deep Learning Specialization and Agentic AI (reflection, tool use, planning and multi-agent workflows).</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="edu-h">
+      <h2 id="edu-h">Education</h2>
+      <p><b><a href="https://www.iiests.ac.in/">IIEST Shibpur</a></b>, B.Tech in Information Technology, 2024 to 2028, CGPA 8.87. Coursework in DSA, OOP design, operating systems, DBMS, networks and machine learning.</p>
+    </section>
+
+    <section class="close">
+      <p>Hiring an ML or backend intern? <a href="mailto:ayush771mishra@gmail.com">Email me</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated December 2026.</p>
+  </footer>
+
+  <script src="ask.js"></script>
+</body>
+</html>
