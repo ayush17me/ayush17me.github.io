@@ -73,7 +73,9 @@ a:hover { text-decoration-thickness: 2px; }
   height: 140px;
   object-fit: cover;
   border: 1px solid var(--ink);
-  align-self: center;
+  align-self: start;
+  /* line the photo's top up with the top of the capital letters in the name */
+  margin-top: calc(clamp(2.6rem, 9vw, 4.2rem) * 0.165);
 }
 
 h1 {
@@ -199,7 +201,7 @@ footer { margin-top: 3rem; font-size: 0.85rem; color: var(--ink-soft); }
 
 @media (max-width: 520px) {
   .masthead { grid-template-columns: 1fr; grid-template-areas: "photo" "name" "ident" "dir"; }
-  .portrait { width: 104px; height: 104px; margin-bottom: 1rem; }
+  .portrait { width: 104px; height: 104px; margin: 0 0 1rem; }
   body { font-size: 16px; padding-top: 2rem; }
   .facts { grid-template-columns: 1fr; gap: 0 0; }
   .facts dd { margin-bottom: 0.6rem; }
