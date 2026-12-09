@@ -10,7 +10,7 @@ const CHUNKS = [
   { src: "Entrepreneurship Development Cell, IIEST Shibpur", text: "Core member of the Entrepreneurship Development Cell (E-Cell) who led coordination for E-Summit '26, managing a team running 10+ keynote sessions and competitions for 2,000+ attendees." },
   { src: "Entrepreneurship Development Cell, IIEST Shibpur", text: "Organized business idea competitions where student founders pitched to seed investors and the campus incubator." },
   { src: "Achievements", text: "Solved 500+ DSA (data structure and algorithm) problems on LeetCode and Codeforces in C++ with optimal time and space complexity, competitive programming." },
-  { src: "Achievements", text: "Completed DeepLearning.AI's Machine Learning Specialization, Deep Learning Specialization and Agentic AI course, covering supervised learning, neural networks, CNNs, sequence models, and AI agents with reflection, tool use, planning and multi-agent workflows." },
+  { src: "Achievements", text: "Completed DeepLearning.AI's Machine Learning Specialization, Deep Learning Specialization and Agentic AI course." },
   { src: "Skills", text: "Languages C++, Python, JavaScript. Frameworks React, FastAPI, PyTorch, TensorFlow, scikit-learn, NumPy, Pandas. Databases and tools MySQL, SQLite, Git, GitHub, LangChain, LangGraph." },
   { src: "Education", text: "B.Tech in Information Technology at IIEST Shibpur, CGPA 8.87, graduating 2028. Coursework in data structures and algorithms, operating systems, DBMS, computer networks and machine learning." },
 ];
@@ -89,10 +89,11 @@ const input = document.getElementById("q");
 const list = document.getElementById("hits");
 
 function run(q) {
-  if (!q.trim()) { list.innerHTML = ""; return; }
+  if (!q.trim()) { list.innerHTML = ""; if (window.onHits) window.onHits(list); return; }
   const hits = search(q);
   if (!hits.length) {
     list.innerHTML = `<li class="miss">Nothing on this page matches “${esc(q)}”. Try a skill, a project name or a tool like PyTorch.</li>`;
+    if (window.onHits) window.onHits(list);
     return;
   }
   const top = hits[0].s;
@@ -102,9 +103,12 @@ function run(q) {
       <span class="src">${esc(CHUNKS[i].src)}</span>
       <p>${highlight(CHUNKS[i].text, terms)}</p>
     </li>`).join("");
+  if (window.onHits) window.onHits(list);
 }
 
 form.addEventListener("submit", (e) => { e.preventDefault(); run(input.value); });
+// The box's × button, Escape, or deleting all the text empties it: hide old results too.
+input.addEventListener("input", () => { if (!input.value.trim() && list.innerHTML) run(""); });
 document.querySelectorAll(".try").forEach((btn) =>
   btn.addEventListener("click", () => { input.value = btn.textContent; run(input.value); })
 );

@@ -209,3 +209,8 @@ footer { margin-top: 3rem; font-size: 0.85rem; color: var(--ink-soft); }
   .src, .hit p { grid-column: 1; }
   .score .bar { width: 4rem; }
 }
+
+/* Hidden until anim.js fades them in; only applies when animations are on. */
+.anim .masthead > *,
+.anim main > section,
+.anim body > footer { visibility: hidden; opacity: 0; }
