@@ -25,7 +25,15 @@
   // Everything else waits until it is 8% up from the bottom, so the fade is seen.
   const later = new IntersectionObserver(show, { rootMargin: "0px 0px -8% 0px" });
 
+  // Anything already on the screen when the page opens shows right away, so a
+  // short phone never has a blank gap at the bottom.
+  let onScreen = 0;
   document.querySelectorAll("main > section > :not(.hits), body > footer").forEach((el) => {
-    (el.tagName === "H2" || el.tagName === "FOOTER" ? early : later).observe(el);
+    if (el.getBoundingClientRect().top < window.innerHeight) {
+      el.style.transitionDelay = onScreen++ * 0.1 + "s";
+      el.classList.add("in");
+    } else {
+      (el.tagName === "H2" || el.tagName === "FOOTER" ? early : later).observe(el);
+    }
   });
 })();
