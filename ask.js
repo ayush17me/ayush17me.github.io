@@ -89,11 +89,10 @@ const input = document.getElementById("q");
 const list = document.getElementById("hits");
 
 function run(q) {
-  if (!q.trim()) { list.innerHTML = ""; if (window.onHits) window.onHits(list); return; }
+  if (!q.trim()) { list.innerHTML = ""; return; }
   const hits = search(q);
   if (!hits.length) {
     list.innerHTML = `<li class="miss">Nothing on this page matches “${esc(q)}”. Try a skill, a project name or a tool like PyTorch.</li>`;
-    if (window.onHits) window.onHits(list);
     return;
   }
   const top = hits[0].s;
@@ -103,7 +102,6 @@ function run(q) {
       <span class="src">${esc(CHUNKS[i].src)}</span>
       <p>${highlight(CHUNKS[i].text, terms)}</p>
     </li>`).join("");
-  if (window.onHits) window.onHits(list);
 }
 
 form.addEventListener("submit", (e) => { e.preventDefault(); run(input.value); });

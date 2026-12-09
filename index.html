@@ -19,11 +19,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,800;1,7..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <link rel="stylesheet" href="style.css?v=10" />
   <script>
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.documentElement.classList.add("anim");
-      setTimeout(function () { if (!window.gsap) document.documentElement.classList.remove("anim"); }, 2500);
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+      document.documentElement.classList.add("reveal");
+      // Safety net: if reveal.js never runs, show everything after 3 seconds.
+      setTimeout(function () { if (!window.__reveal) document.documentElement.classList.remove("reveal"); }, 3000);
     }
   </script>
 </head>
@@ -31,7 +32,7 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="masthead">
-    <img class="portrait" src="portrait.jpg" alt="Ayush Mishra" width="140" height="140" />
+    <img class="portrait" src="portrait.jpg?v=2" alt="Ayush Mishra" width="140" height="140" />
     <h1>Ayush Mishra</h1>
     <p class="ident">IT undergrad at IIEST Shibpur, class&nbsp;of&nbsp;2028, working across machine learning, agentic AI and backend systems.</p>
     <nav class="dir" aria-label="Links">
@@ -143,9 +144,7 @@
     <p>Last updated December 2026.</p>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-  <script src="ask.js?v=5"></script>
-  <script src="anim.js?v=1"></script>
+  <script src="ask.js?v=6"></script>
+  <script src="reveal.js?v=1"></script>
 </body>
 </html>

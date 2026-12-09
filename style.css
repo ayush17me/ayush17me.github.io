@@ -210,7 +210,44 @@ footer { margin-top: 3rem; font-size: 0.85rem; color: var(--ink-soft); }
   .score .bar { width: 4rem; }
 }
 
-/* Hidden until anim.js fades them in; only applies when animations are on. */
-.anim .masthead > *,
-.anim main > section,
-.anim body > footer { visibility: hidden; opacity: 0; }
+/* Very small phones (e.g. iPhone SE, 320px): keep the name on one line. */
+@media (max-width: 360px) {
+  h1 { font-size: 2.25rem; }
+  .dir { column-gap: 0.85rem; }            /* keep all four links on one row */
+}
+
+/* Narrow phones: slightly smaller search text so "Ask about a skill" is never cut off. */
+@media (max-width: 420px) {
+  #q { font-size: 0.85rem; padding-left: 0.6rem; padding-right: 0.6rem; }
+}
+@media (max-width: 340px) {
+  #q { font-size: 0.78rem; }
+}
+
+/* ---------- Entrance animations (CSS; reveal.js only marks pieces as seen) ---------- */
+/* Skipped entirely for visitors who ask their device for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* 1. Header: photo, name, tagline and links rise in one after another on load. */
+  .masthead > * { animation: rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .masthead > h1 { animation-delay: 0.12s; }
+  .masthead > .ident { animation-delay: 0.24s; }
+  .masthead > .dir { animation-delay: 0.36s; }
+
+  /* 2. Scroll: each heading, project and list fades up the first time it comes
+     onto the screen (reveal.js adds the "in" class once). Hidden only while
+     the "reveal" class is on, so without JavaScript everything just shows. */
+  .reveal main > section > *,
+  .reveal body > footer {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal main > section > .in,
+  .reveal body > footer.in { opacity: 1; transform: none; }
+}
