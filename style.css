@@ -84,7 +84,7 @@ h1 {
   letter-spacing: -0.03em;
 }
 
-.ident { max-width: 34rem; color: var(--ink-soft); font-size: 1.05rem; margin-bottom: 0.9rem; }
+.ident { max-width: 34rem; color: var(--ink-soft); font-size: 1.05rem; margin-bottom: 0.6rem; }
 
 .dir { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
 
