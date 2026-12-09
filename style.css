@@ -241,7 +241,7 @@ footer { margin-top: 3rem; font-size: 0.85rem; color: var(--ink-soft); }
   /* 2. Scroll: each heading, project and list fades up the first time it comes
      onto the screen (reveal.js adds the "in" class once). Hidden only while
      the "reveal" class is on, so without JavaScript everything just shows. */
-  .reveal main > section > *,
+  .reveal main > section > :not(.hits),
   .reveal body > footer {
     opacity: 0;
     transform: translateY(24px);

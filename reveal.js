@@ -21,10 +21,11 @@
   // Headings and the footer appear as soon as their top edge enters the screen,
   // so the next heading always peeks in as the cue to keep scrolling.
   const early = new IntersectionObserver(show);
+  // (The search results list is left out: it starts empty and has its own animation.)
   // Everything else waits until it is 8% up from the bottom, so the fade is seen.
   const later = new IntersectionObserver(show, { rootMargin: "0px 0px -8% 0px" });
 
-  document.querySelectorAll("main > section > *, body > footer").forEach((el) => {
+  document.querySelectorAll("main > section > :not(.hits), body > footer").forEach((el) => {
     (el.tagName === "H2" || el.tagName === "FOOTER" ? early : later).observe(el);
   });
 })();
