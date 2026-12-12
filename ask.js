@@ -8,13 +8,11 @@ const CHUNKS = [
   { src: "Vedic Raga Recommender", text: "Full-stack raga recommendation system that detects user emotion with NavrasaNet, a deep learning model reaching 87.32% accuracy across Navarasa states on a custom 21,752-frame dataset grounded in the Natyashastra." },
   { src: "Vedic Raga Recommender", text: "Weighted scoring engine ranks 70+ ragas by bhava match, season (ritu) and time of day (prahara) using live Open-Meteo weather and GPS, mapped to 530+ curated YouTube performances of Indian classical music." },
   { src: "Vedic Raga Recommender", text: "Six listening modes including therapeutic, traditional, study, gym, sleep and meditation, served by a FastAPI backend with JWT authentication and SQLite persistence." },
-  { src: "Autojudge", text: "NLP pipeline on 4,000+ programming problems predicting a difficulty tier and score from problem text, using TF-IDF features from titles, descriptions and I/O specifications." },
-  { src: "Autojudge", text: "Ensemble machine learning with Random Forest and XGBoost, SMOTE class rebalancing and hyperparameter tuning, deployed as a real-time Streamlit app." },
   { src: "Entrepreneurship Development Cell, IIEST Shibpur", text: "Core member of the Entrepreneurship Development Cell (E-Cell) who led coordination for E-Summit '26, managing a team running 10+ keynote sessions and competitions for 2,000+ attendees." },
   { src: "Entrepreneurship Development Cell, IIEST Shibpur", text: "Organized business idea competitions where student founders pitched to seed investors and the campus incubator." },
   { src: "Achievements", text: "Solved 500+ DSA (data structure and algorithm) problems on LeetCode and Codeforces in C++ with optimal time and space complexity, competitive programming." },
   { src: "Achievements", text: "Completed DeepLearning.AI's Machine Learning Specialization, Deep Learning Specialization and Agentic AI course." },
-  { src: "Skills", text: "Languages C++, Python, JavaScript. Frameworks React, FastAPI, PyTorch, TensorFlow, scikit-learn, NumPy, Pandas. Databases and tools MySQL, SQLite, Git, GitHub, LangChain, LangGraph." },
+  { src: "Skills", text: "Languages C++, Python, JavaScript. Frameworks React, FastAPI, PyTorch, TensorFlow, NumPy, Pandas. Databases and tools MySQL, SQLite, Git, GitHub, LangChain, LangGraph." },
   { src: "Education", text: "B.Tech in Information Technology at IIEST Shibpur, CGPA 8.87, graduating 2028. Coursework in data structures and algorithms, operating systems, DBMS, computer networks and machine learning." },
 ];
 
