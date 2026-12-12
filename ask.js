@@ -2,9 +2,9 @@
 // It is the retrieve step of a RAG pipeline, without the LLM that would write the answer.
 
 const CHUNKS = [
-  { src: "AskData: Agentic AI Data Analyst", text: "Agentic AI data analyst for text-to-SQL: ask a question and an AI agent built with LangGraph writes the SQL, runs it on PostgreSQL and explains the result in plain English. If a query fails, the LLM reads the error and tries again." },
-  { src: "AskData: Agentic AI Data Analyst", text: "The same agent handles small ETL jobs. It extracts data from a CSV or an API, writes Python code to transform it, and saves the result as a new file." },
-  { src: "AskData: Agentic AI Data Analyst", text: "FastAPI backend and React interface. LLM-generated code isn't trusted by default: SQL queries are validated and run as a read-only database user, while ETL code runs in a Docker sandbox with no network access. Answered 28 of 29 unseen test questions correctly (97%). Stack includes pandas, LangSmith and pytest." },
+  { src: "AskData: AI Agent for SQL and ETL", text: "Agentic AI data analyst for text-to-SQL: ask a question and an AI agent built with LangGraph writes the SQL, runs it on PostgreSQL and explains the result in plain English. If a query fails, the LLM reads the error and tries again." },
+  { src: "AskData: AI Agent for SQL and ETL", text: "The same agent handles small ETL jobs. It extracts data from a CSV or an API, writes Python code to transform it, and saves the result as a new file." },
+  { src: "AskData: AI Agent for SQL and ETL", text: "FastAPI backend and React interface. LLM-generated code isn't trusted by default: SQL queries are validated and run as a read-only database user, while ETL code runs in a Docker sandbox with no network access. Answered 28 of 29 unseen test questions correctly (97%). Stack includes pandas, LangSmith and pytest." },
   { src: "Vedic Raga Recommender", text: "Full-stack raga recommendation system that detects user emotion with NavrasaNet, a deep learning model reaching 87.32% accuracy across Navarasa states on a custom 21,752-frame dataset grounded in the Natyashastra." },
   { src: "Vedic Raga Recommender", text: "Weighted scoring engine ranks 70+ ragas by bhava match, season (ritu) and time of day (prahara) using live Open-Meteo weather and GPS, mapped to 530+ curated YouTube performances of Indian classical music." },
   { src: "Vedic Raga Recommender", text: "Six listening modes including therapeutic, traditional, study, gym, sleep and meditation, served by a FastAPI backend with JWT authentication and SQLite persistence." },
