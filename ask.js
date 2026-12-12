@@ -2,6 +2,9 @@
 // It is the retrieve step of a RAG pipeline, without the LLM that would write the answer.
 
 const CHUNKS = [
+  { src: "AskData: Agentic AI Data Analyst", text: "Agentic AI data analyst for text-to-SQL: an LLM agent built with LangGraph and Gemini turns plain English questions into SQL, runs it on PostgreSQL and explains the result. If a query fails, the agent reads the error and tries again." },
+  { src: "AskData: Agentic AI Data Analyst", text: "LLM-generated code isn't trusted by default: every query goes through SQL validation and runs as a read-only database user, while Python ETL jobs run in a Docker sandbox with no network access." },
+  { src: "AskData: Agentic AI Data Analyst", text: "FastAPI backend with a REST API and a responsive React interface, deployed on Render with Neon Postgres. Answered 28 of 29 unseen test questions correctly (97%). Stack includes LangSmith and pytest." },
   { src: "Vedic Raga Recommender", text: "Full-stack raga recommendation system that detects user emotion with NavrasaNet, a deep learning model reaching 87.32% accuracy across Navarasa states on a custom 21,752-frame dataset grounded in the Natyashastra." },
   { src: "Vedic Raga Recommender", text: "Weighted scoring engine ranks 70+ ragas by bhava match, season (ritu) and time of day (prahara) using live Open-Meteo weather and GPS, mapped to 530+ curated YouTube performances of Indian classical music." },
   { src: "Vedic Raga Recommender", text: "Six listening modes including therapeutic, traditional, study, gym, sleep and meditation, served by a FastAPI backend with JWT authentication and SQLite persistence." },
