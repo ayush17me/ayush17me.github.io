@@ -81,13 +81,13 @@
 
       <article class="entry">
         <h3>AskData: Agentic AI Data Analyst</h3>
-        <p class="sub">Ask a database questions in plain English and get answers</p>
+        <p class="sub">Ask a database questions in plain English</p>
         <ul>
-          <li>An AI agent built with LangGraph and Gemini (LLM) turns each question into SQL, runs it on PostgreSQL and explains the result in plain English. If a query fails, the agent reads the error and tries again.</li>
+          <li>An AI agent built with LangGraph and an LLM turns each question into SQL, runs it on PostgreSQL and explains the result in plain English. If a query fails, the agent reads the error and tries again.</li>
           <li>LLM-generated code isn't trusted by default. Every query goes through SQL validation and runs as a read-only database user, while Python ETL jobs run in a Docker sandbox with no network access.</li>
           <li>It answered <b>28 of 29</b> unseen test questions correctly (97%). The app has a FastAPI REST API and a responsive React interface, and is deployed on Render with Neon Postgres.</li>
         </ul>
-        <p class="stack">Python, LangGraph, Gemini, PostgreSQL, SQL, FastAPI, React, Docker, LangSmith, pytest</p>
+        <p class="stack">Python, LangGraph, PostgreSQL, SQL, FastAPI, React, Docker, LangSmith, pytest</p>
         <p class="see"><a href="https://ai-data-agent-5oy6.onrender.com/">Live demo</a> (access code: aiagent123)</p>
         <p class="see"><a href="https://github.com/ayush17me">Source on GitHub</a></p>
       </article>
@@ -157,7 +157,7 @@
     <p>Last updated December 2026.</p>
   </footer>
 
-  <script src="ask.js?v=7"></script>
+  <script src="ask.js?v=8"></script>
   <script src="reveal.js?v=4"></script>
 </body>
 </html>
